@@ -1,0 +1,96 @@
+Lista de Exercícios Introdução a programação 
+
+Exercício 1:
+
+#include <stdio.h>
+int main (){
+    float largura, comprimento, area;
+    printf("--- Sistema de Vendas Imobilis---\n");
+    printf(" Digite a largura do terreno (em metros):");
+    scanf("%f", &largura);
+    printf(" Digite o comprimento do terreno (em metros):");
+    scanf("%f", &comprimento);
+    area = largura * comprimento;
+    printf("\n-------------------------\n");
+    printf(" A area total do terreno é: %.2f m²\n", area );
+    printf("-----------------------------\n");
+    
+    return 0;
+    
+}
+
+Exercício 2:
+
+#include <stdio.h>
+int main (){
+    int cavalos, totalFerraduras;
+    printf("--- calculo de ferraduras---\n");
+    
+    printf(" Digite a quantidade de cavalos comprados:");
+    scanf("%d", &cavalos);
+    
+    totalFerraduras = cavalos * 4;
+    
+    printf(" Para equipar %d cavalos sao necessarios %d ferraduras.\n", cavalos,totalFerraduras);
+   
+ 
+    return 0;
+    
+}
+
+Exercício 3:
+
+#include <stdio.h>
+int main (){
+    int qtdPaes , qtdBroas;
+    float totalArrecadado , valorPoupanca;
+    
+    printf("--- Padaria Hot Pao: Controle de Vendas---\n");
+    
+    printf(" Quantidade de paes vendidos:");
+    scanf("%d", &qtdPaes);
+    
+    printf(" Quantidade de broas vendidos:");
+    scanf("%d", &qtdBroas);
+    
+    totalArrecadado = (qtdPaes * 0,12) + (qtdBroas * 1.50);
+    
+    valorPoupanca = totalArrecadado * 0.10;
+    
+    printf("\n===========================\n");
+    printf(" Total arrecadado: R$ %.2f\n", totalArrecadado);
+    printf(" valor a guardar na poupanca: R$ %.2f\n", valorPoupanca);
+    printf("==============================\n");
+   
+ 
+    return 0;
+    
+}
+
+Exercício 4:
+
+#include <stdio.h>
+#include <ctype.h>
+int main (){
+    char nome [100];
+    int idade, totalDias;
+    
+    printf("--- Contador de dias de Vida---\n");
+    
+    printf(" Digite o seu nome:");
+    scanf("%[^\n]", nome);
+    
+    printf(" Digite sua Idade:");
+    scanf("%d", &idade);
+    
+    totalDias = idade * 365;
+    
+   
+    
+    printf("\n%s, VOCE JA VIVEU %d DIAS \n", nome , totalDias);
+    
+ 
+    return 0;
+    
+}
+
